@@ -22,7 +22,7 @@ Hi, I am [Nakul AHlawat]!
 
 ## Featured Projects
 
-- [CSE103 Lab — LAB 3](https://github.com/[username]/cse103-lab-LAB3)
+- [CSE103 Lab — LAB 3](https://github.com/nakulahlawat117-collab/cse103-lab-LAB3.git)
 
 Git workflows, API interaction, and Markdown documentation
 
